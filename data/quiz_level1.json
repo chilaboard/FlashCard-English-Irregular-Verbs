@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of the verb \"cut\"?",
+    "options": [
+      "cut",
+      "cutted",
+      "cot",
+      "cutting"
+    ],
+    "answer": "cut",
+    "explanation": "فعل cut از افعال الگوی A-A-A است و هر سه شکل گذشته و اسم مفعول آن عیناً cut باقی می‌ماند."
+  },
+  {
+    "id": 2,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of the verb \"put\" is _____.",
+    "options": [],
+    "answer": "put",
+    "explanation": "فعل put در هر سه شکل مصدر، گذشته ساده و اسم مفعول کاملاً یکسان (put) است."
+  },
+  {
+    "id": 3,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Persian meaning of the verb \"shut\"?",
+    "options": [
+      "بستن",
+      "شکستن",
+      "پریدن",
+      "انداختن"
+    ],
+    "answer": "بستن",
+    "explanation": "معنی پایه فعل shut «بستن» است و هر سه شکل آن یکسان (shut - shut - shut) است."
+  },
+  {
+    "id": 4,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The verb \"hit\" belongs to the A-A-A pattern, so its Past Participle is _____.",
+    "options": [],
+    "answer": "hit",
+    "explanation": "در الگوی A-A-A، شکل گذشته و اسم مفعول تغییری نمی‌کند؛ بنابراین اسم مفعول hit همان hit است."
+  },
+  {
+    "id": 5,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "Which verb means \"صدمه زدن / آسیب دیدن\" and has the same form in Past Simple and Past Participle?",
+    "options": [
+      "hurt",
+      "hunt",
+      "hear",
+      "hate"
+    ],
+    "answer": "hurt",
+    "explanation": "فعل hurt به معنی صدمه زدن/درد گرفتن است و هر سه شکل آن hurt - hurt - hurt است."
+  },
+  {
+    "id": 6,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple of \"come\" is came, and its Past Participle is _____.",
+    "options": [],
+    "answer": "come",
+    "explanation": "فعل come از الگوی A-B-A پیروی می‌کند (come - came - come) و اسم مفعول آن دوباره come می‌شود."
+  },
+  {
+    "id": 7,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"become\"?",
+    "options": [
+      "became",
+      "becomed",
+      "become",
+      "becoming"
+    ],
+    "answer": "became",
+    "explanation": "فعل become مانند come رفتار می‌کند و گذشتهٔ ساده آن became است."
+  },
+  {
+    "id": 8,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"bring\"?",
+    "options": [
+      "brought",
+      "bought",
+      "brang",
+      "bringed"
+    ],
+    "answer": "brought",
+    "explanation": "گذشتهٔ ساده فعل bring کلمهٔ brought است (با bought از فعل buy اشتباه نشود)."
+  },
+  {
+    "id": 9,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"keep\" is _____.",
+    "options": [],
+    "answer": "kept",
+    "explanation": "فعل keep بر اساس الگوی تغییر eep به ept، در گذشته و اسم مفعول تبدیل به kept می‌شود."
+  },
+  {
+    "id": 10,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What are the Past Simple and Past Participle forms of \"buy\"?",
+    "options": [
+      "bought / bought",
+      "brought / brought",
+      "buyed / buyed",
+      "bout / bout"
+    ],
+    "answer": "bought / bought",
+    "explanation": "شکل دوم و سوم فعل buy هر دو bought است."
+  },
+  {
+    "id": 11,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of the verb \"sell\"?",
+    "options": [
+      "sold",
+      "selled",
+      "soled",
+      "sail"
+    ],
+    "answer": "sold",
+    "explanation": "فعل sell در زمان گذشته ساده و اسم مفعول به sold تبدیل می‌شود (sell - sold - sold)."
+  },
+  {
+    "id": 12,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The verb \"tell\" changes to _____ in the Past Simple tense.",
+    "options": [],
+    "answer": "told",
+    "explanation": "فعل tell طبق الگوی تغییر ell به old، در گذشته ساده told می‌شود."
+  },
+  {
+    "id": 13,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "Which verb means \"خوابیدن\" and changes to \"slept\" in the past tense?",
+    "options": [
+      "sleep",
+      "sweep",
+      "slip",
+      "steep"
+    ],
+    "answer": "sleep",
+    "explanation": "فعل sleep به معنی خوابیدن است و گذشته و اسم مفعول آن slept می‌باشد."
+  },
+  {
+    "id": 14,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"say\" is _____.",
+    "options": [],
+    "answer": "said",
+    "explanation": "فعل say با تغییر ay به aid در گذشته ساده و اسم مفعول به said تبدیل می‌شود."
+  },
+  {
+    "id": 15,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Participle form of \"pay\"?",
+    "options": [
+      "paid",
+      "payed",
+      "paying",
+      "poid"
+    ],
+    "answer": "paid",
+    "explanation": "هر دو شکل گذشته و اسم مفعول فعل pay کلمهٔ paid است."
+  },
+  {
+    "id": 16,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"meet\"?",
+    "options": [
+      "met",
+      "meeted",
+      "meat",
+      "mate"
+    ],
+    "answer": "met",
+    "explanation": "فعل meet در گذشته ساده با کوتاه شدن واکه (ee به e) به met تبدیل می‌شود."
+  },
+  {
+    "id": 17,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The verb \"send\" changes to _____ in the Past Simple tense.",
+    "options": [],
+    "answer": "sent",
+    "explanation": "فعل send با تغییر حرف پایانی d به t در گذشته به sent تبدیل می‌شود."
+  },
+  {
+    "id": 18,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Persian meaning of the verb \"build\" (Past: built)?",
+    "options": [
+      "ساختن",
+      "سوزاندن",
+      "شنیدن",
+      "فروختن"
+    ],
+    "answer": "ساختن",
+    "explanation": "معنی پایه فعل build «ساختن» است و گذشته آن built می‌باشد."
+  },
+  {
+    "id": 19,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"spend\" is _____.",
+    "options": [],
+    "answer": "spent",
+    "explanation": "فعل spend طبق قاعده تبدیل d به t در گذشته و اسم مفعول spent می‌شود."
+  },
+  {
+    "id": 20,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"hear\"?",
+    "options": [
+      "heard",
+      "heared",
+      "heart",
+      "heardy"
+    ],
+    "answer": "heard",
+    "explanation": "فعل hear در زمان گذشته با افزودن d به صورت heard نوشته و تلفظ می‌شود."
+  },
+  {
+    "id": 21,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of the verb \"win\"?",
+    "options": [
+      "won",
+      "winned",
+      "wan",
+      "one"
+    ],
+    "answer": "won",
+    "explanation": "فعل win با تغییر واکهٔ i به o/u در گذشته به won تبدیل می‌شود (win - won - won)."
+  },
+  {
+    "id": 22,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The verb \"find\" changes to _____ in the Past Simple tense.",
+    "options": [],
+    "answer": "found",
+    "explanation": "فعل find طبق الگوی ind به ound، در زمان گذشته و اسم مفعول به found تبدیل می‌شود."
+  },
+  {
+    "id": 23,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"stand\"?",
+    "options": [
+      "stood",
+      "standed",
+      "stone",
+      "sted"
+    ],
+    "answer": "stood",
+    "explanation": "فعل stand در گذشته به stood تبدیل می‌شود (stand - stood - stood)."
+  },
+  {
+    "id": 24,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"understand\" is _____.",
+    "options": [],
+    "answer": "understood",
+    "explanation": "فعل understand مشابه stand مشتق شده و در گذشته به understood تبدیل می‌شود."
+  },
+  {
+    "id": 25,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "Which verb means \"ترک کردن / باقی گذاشتن\" and changes to \"left\" in the past?",
+    "options": [
+      "leave",
+      "live",
+      "lose",
+      "lift"
+    ],
+    "answer": "leave",
+    "explanation": "فعل leave به معنی ترک کردن یا جا گذاشتن است و شکل گذشتهٔ آن left می‌باشد."
+  },
+  {
+    "id": 26,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of the verb \"lose\" (گم کردن / باختن) is _____.",
+    "options": [],
+    "answer": "lost",
+    "explanation": "فعل lose در گذشته ساده و اسم مفعول به صورت lost نوشته می‌شود."
+  },
+  {
+    "id": 27,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"hold\"?",
+    "options": [
+      "held",
+      "holded",
+      "holed",
+      "holden"
+    ],
+    "answer": "held",
+    "explanation": "فعل hold در زمان گذشته ساده به صورت held درمی‌آید (hold - held - held)."
+  },
+  {
+    "id": 28,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"dig\" (کندن / حفر کردن)?",
+    "options": [
+      "dug",
+      "digged",
+      "dag",
+      "dog"
+    ],
+    "answer": "dug",
+    "explanation": "فعل dig با تغییر واکه به u در گذشته و اسم مفعول به dug تبدیل می‌شود."
+  },
+  {
+    "id": 29,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The verb \"begin\" follows the i-a-u pattern; its Past Simple form is _____.",
+    "options": [],
+    "answer": "began",
+    "explanation": "فعل begin در گذشته ساده began و در اسم مفعول begun می‌شود (الگوی i-a-u)."
+  },
+  {
+    "id": 30,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"drink\"?",
+    "options": [
+      "drank",
+      "drunk",
+      "drinked",
+      "dronk"
+    ],
+    "answer": "drank",
+    "explanation": "در الگوی i-a-u، گذشتهٔ ساده drink برابر drank است (و drunk اسم مفعول آن است)."
+  },
+  {
+    "id": 31,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of the verb \"sing\"?",
+    "options": [
+      "sang",
+      "sung",
+      "singed",
+      "song"
+    ],
+    "answer": "sang",
+    "explanation": "فعل sing طبق الگوی i-a-u در گذشته ساده sang و در اسم مفعول sung می‌شود."
+  },
+  {
+    "id": 32,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"swim\" is _____.",
+    "options": [],
+    "answer": "swam",
+    "explanation": "فعل swim با تغییر واکه در گذشته ساده به swam تبدیل می‌شود (swim - swam - swum)."
+  },
+  {
+    "id": 33,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Participle form of \"eat\"?",
+    "options": [
+      "eaten",
+      "ate",
+      "eated",
+      "eating"
+    ],
+    "answer": "eaten",
+    "explanation": "فعل eat از الگوی A-B-C پیروی می‌کند: گذشته ساده ate و اسم مفعول آن eaten است."
+  },
+  {
+    "id": 34,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"fall\" (افتادن) is _____.",
+    "options": [],
+    "answer": "fell",
+    "explanation": "فعل fall در زمان گذشته ساده به fell و در اسم مفعول به fallen تبدیل می‌شود."
+  },
+  {
+    "id": 35,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of the verb \"give\"?",
+    "options": [
+      "gave",
+      "given",
+      "gived",
+      "gov"
+    ],
+    "answer": "gave",
+    "explanation": "گذشتهٔ ساده give برابر gave است و given اسم مفعول آن می‌باشد."
+  },
+  {
+    "id": 36,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The verb \"take\" changes to _____ in the Past Simple tense.",
+    "options": [],
+    "answer": "took",
+    "explanation": "صرف فعل take به صورت take - took - taken است؛ بنابراین گذشته ساده آن took است."
+  },
+  {
+    "id": 37,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Participle form of \"write\"?",
+    "options": [
+      "written",
+      "wrote",
+      "writed",
+      "writing"
+    ],
+    "answer": "written",
+    "explanation": "فعل write در زمان گذشته wrote و در اسم مفعول (Past Participle) به written تبدیل می‌شود."
+  },
+  {
+    "id": 38,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"drive\"?",
+    "options": [
+      "drove",
+      "driven",
+      "drived",
+      "drave"
+    ],
+    "answer": "drove",
+    "explanation": "گذشتهٔ ساده فعل drive برابر drove است (و driven اسم مفعول آن می‌باشد)."
+  },
+  {
+    "id": 39,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"speak\" is _____.",
+    "options": [],
+    "answer": "spoke",
+    "explanation": "فعل speak در زمان گذشته ساده spoke و در اسم مفعول spoken می‌شود."
+  },
+  {
+    "id": 40,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Participle form of \"break\" (شکستن)?",
+    "options": [
+      "broken",
+      "broke",
+      "breaked",
+      "braking"
+    ],
+    "answer": "broken",
+    "explanation": "صرف فعل break به شکل break - broke - broken است و اسم مفعول آن broken می‌باشد."
+  },
+  {
+    "id": 41,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of the verb \"choose\"?",
+    "options": [
+      "chose",
+      "chosen",
+      "choosed",
+      "choice"
+    ],
+    "answer": "chose",
+    "explanation": "فعل choose در زمان گذشته ساده به chose و در اسم مفعول به chosen تبدیل می‌شود."
+  },
+  {
+    "id": 42,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of the verb \"freeze\" is _____.",
+    "options": [],
+    "answer": "froze",
+    "explanation": "صرف فعل freeze به صورت freeze - froze - frozen است و گذشتهٔ ساده آن froze می‌باشد."
+  },
+  {
+    "id": 43,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"know\"?",
+    "options": [
+      "knew",
+      "known",
+      "knowed",
+      "new"
+    ],
+    "answer": "knew",
+    "explanation": "فعل know در گذشته ساده به knew و در اسم مفعول به known تبدیل می‌شود."
+  },
+  {
+    "id": 44,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of the verb \"fly\" is _____.",
+    "options": [],
+    "answer": "flew",
+    "explanation": "فعل fly در زمان گذشته ساده flew و در اسم مفعول flown است."
+  },
+  {
+    "id": 45,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Participle form of \"grow\"?",
+    "options": [
+      "grown",
+      "grew",
+      "growed",
+      "grain"
+    ],
+    "answer": "grown",
+    "explanation": "الگوی صرف فعل grow به شکل grow - grew - grown است؛ بنابراین اسم مفعول آن grown است."
+  },
+  {
+    "id": 46,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of the verb \"go\"?",
+    "options": [
+      "went",
+      "gone",
+      "goed",
+      "going"
+    ],
+    "answer": "went",
+    "explanation": "فعل go از افعال استثنایی و پرکاربرد است که گذشته ساده آن went و اسم مفعول آن gone می‌باشد."
+  },
+  {
+    "id": 47,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"see\" is _____.",
+    "options": [],
+    "answer": "saw",
+    "explanation": "صرف فعل see به صورت see - saw - seen است؛ بنابراین گذشته ساده آن saw است."
+  },
+  {
+    "id": 48,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"do\"?",
+    "options": [
+      "did",
+      "done",
+      "doed",
+      "does"
+    ],
+    "answer": "did",
+    "explanation": "گذشتهٔ ساده فعل do کلمهٔ did است (و done اسم مفعول آن است)."
+  },
+  {
+    "id": 49,
+    "level": "easy",
+    "type": "fill_blank",
+    "question": "The Past Simple form of \"wear\" (پوشیدن) is _____.",
+    "options": [],
+    "answer": "wore",
+    "explanation": "صرف فعل wear به صورت wear - wore - worn است و گذشته ساده آن wore می‌باشد."
+  },
+  {
+    "id": 50,
+    "level": "easy",
+    "type": "multiple_choice",
+    "question": "What is the Past Simple form of \"get\"?",
+    "options": [
+      "got",
+      "gotten",
+      "getted",
+      "gat"
+    ],
+    "answer": "got",
+    "explanation": "گذشتهٔ ساده فعل get کلمهٔ got است (get - got - got/gotten)."
+  }
+]

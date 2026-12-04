@@ -1,0 +1,51 @@
+{
+  "app": {
+    "title": "افعال بی‌قاعده انگلیسی",
+    "subtitle": "فلش‌کارت و جعبه لایتنر هوشمند",
+    "brand_name": " @chilaboard چیلابرد",
+    "brand_url": "https://t.me/chilaboard"
+  },
+  "links": [
+    {
+      "id": "github",
+      "title": "مخزن گیت‌هاب پروژه",
+      "icon": "🛠️",
+      "url": "https://github.com/..."
+    },
+    {
+      "id": "video",
+      "title": "ویدئوی راهنمای آموزشی",
+      "icon": "🎬",
+      "url": "https://aparat.com/..."
+    },
+    {
+      "id": "pdf",
+      "title": "دانلود نسخه چاپی PDF",
+      "icon": "🖨️",
+      "url": "https://..."
+    },
+    {
+      "id": "support",
+      "title": "پشتیبانی و ارتباط با ما",
+      "icon": "💬",
+      "url": "https://t.me/chilaboard"
+    }
+  ],
+  "quiz_settings": {
+    "easy": {
+      "question_count": 10,
+      "time_seconds": 120,
+      "label": "آسان"
+    },
+    "medium": {
+      "question_count": 15,
+      "time_seconds": 180,
+      "label": "متوسط"
+    },
+    "hard": {
+      "question_count": 20,
+      "time_seconds": 240,
+      "label": "سخت"
+    }
+  }
+}

@@ -1,0 +1,577 @@
+[
+  {
+    "id": 1,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which of the following sentences illustrates the unique phonological characteristic of the verb 'read' in the past simple?",
+    "options": [
+      "The spelling remains 'read' while the pronunciation shifts from /riːd/ to /rɛd/.",
+      "The spelling changes to 'red' to reflect the /rɛd/ pronunciation.",
+      "The spelling becomes 'readed' with an added dental suffix.",
+      "Both the spelling and the pronunciation remain exactly /riːd/ in all forms."
+    ],
+    "answer": "The spelling remains 'read' while the pronunciation shifts from /riːd/ to /rɛd/.",
+    "explanation": "فعل read با اینکه در ظاهر در هر سه شکل به صورت read نوشته می‌شود، اما تلفظ گذشته و اسم مفعول آن تغییر کرده و به صورت /rɛd/ ادا می‌شود."
+  },
+  {
+    "id": 2,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'burst' belongs to the A-A-A invariant pattern; therefore, the correct past simple form in 'The balloon suddenly _____ yesterday' is _____.",
+    "options": [],
+    "answer": "burst",
+    "explanation": "فعل burst در هر سه حالت شکل یکسان دارد (burst-burst-burst) و حالت گذشته باقاعده یا تغییریافته ندارد."
+  },
+  {
+    "id": 3,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "A learner writes: 'The news spreaded quickly throughout the town.' What correction best aligns with standard irregular verb patterns?",
+    "options": [
+      "Replace 'spreaded' with 'spread', because it follows the A-A-A invariant pattern.",
+      "Replace 'spreaded' with 'spred', modifying the vowel.",
+      "Replace 'spreaded' with 'spreaden' to mark the passive sense.",
+      "Keep 'spreaded' as it is an acceptable regular variant."
+    ],
+    "answer": "Replace 'spreaded' with 'spread', because it follows the A-A-A invariant pattern.",
+    "explanation": "فعل spread در دستهٔ A-A-A قرار دارد و شکل گذشته و اسم مفعول آن بدون تغییر spread است."
+  },
+  {
+    "id": 4,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "In the A-B-A pattern of 'run', the present base form is 'run', the past simple is 'ran', and the past participle returns to _____.",
+    "options": [],
+    "answer": "run",
+    "explanation": "الگوی A-B-A مانند run-ran-run در حالت سوم دقیقاً به شکل پایه بازمی‌گردد."
+  },
+  {
+    "id": 5,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which sentence correctly demonstrates the A-B-A morphological return pattern for 'become'?",
+    "options": [
+      "He became a doctor last year, and he has now become the head of surgery.",
+      "He become a doctor last year, and he has now became the head of surgery.",
+      "He became a doctor last year, and he has now becomed the head of surgery.",
+      "He become a doctor last year, and he has now becomen the head of surgery."
+    ],
+    "answer": "He became a doctor last year, and he has now become the head of surgery.",
+    "explanation": "گذشتهٔ سادهٔ become به صورت became و اسم مفعول آن با بازگشت به شکل پایه become است."
+  },
+  {
+    "id": 6,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The past simple form of 'bring' ending in the '-ought' pattern is _____.",
+    "options": [],
+    "answer": "brought",
+    "explanation": "فعل bring با الگوی -ought تغییر می‌کند و گذشتهٔ آن brought است."
+  },
+  {
+    "id": 7,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which pair of verbs forms both the past simple and past participle with '-aught' rather than '-ought'?",
+    "options": [
+      "catch / teach",
+      "fight / think",
+      "buy / bring",
+      "seek / think"
+    ],
+    "answer": "catch / teach",
+    "explanation": "افعال catch (caught) و teach (taught) با پسوند -aught ساخته می‌شوند، در حالی که بقیه مانند thought، brought و fought با -ought هستند."
+  },
+  {
+    "id": 8,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'sleep' shortens its double vowel and adds a 't', resulting in the past simple form _____.",
+    "options": [],
+    "answer": "slept",
+    "explanation": "فعل sleep بر اساس الگوی -eep به -ept به slept تبدیل می‌شود."
+  },
+  {
+    "id": 9,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Why does 'cost' remain 'cost' in 'The ticket cost 50 dollars yesterday', while 'sell' becomes 'sold'?",
+    "options": [
+      "'cost' belongs to the A-A-A invariant class, whereas 'sell' follows the -ell to -old A-B-B vowel shift.",
+      "'cost' is a regular verb while 'sell' is irregular.",
+      "'sell' is a stative verb while 'cost' is a dynamic verb.",
+      "Both are A-A-A verbs, but 'sell' has a phonetic exception."
+    ],
+    "answer": "'cost' belongs to the A-A-A invariant class, whereas 'sell' follows the -ell to -old A-B-B vowel shift.",
+    "explanation": "فعل cost سه‌حالتهٔ یکسان (A-A-A) است و تغییری نمی‌کند، ولی sell با تبدیل واکه به sold (الگوی A-B-B) درمی‌آید."
+  },
+  {
+    "id": 10,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'tell' mirrors 'sell' by changing its root vowel and ending to '-old'; its past form is _____.",
+    "options": [],
+    "answer": "told",
+    "explanation": "فعل tell طبق الگوی -ell به -old در گذشته و اسم مفعول به told تبدیل می‌شود."
+  },
+  {
+    "id": 11,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which sentence correctly reflects the historical irregular spelling rule for the verb 'pay'?",
+    "options": [
+      "He paid all his debts before leaving the country.",
+      "He payed all his debts before leaving the country.",
+      "He did payed all his debts before leaving the country.",
+      "He payd all his debts before leaving the country."
+    ],
+    "answer": "He paid all his debts before leaving the country.",
+    "explanation": "گذشتهٔ مالی و رایج فعل pay به شکل paid نوشته می‌شود و شکل payed فقط در اصطلاحات ناتیکال/دریایی (مثل طناب دادن) کاربرد دارد."
+  },
+  {
+    "id": 12,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The past simple of 'say' is spelled 'said' and pronounced with the vowel sound _____ (IPA: /sɛd/).",
+    "options": [],
+    "answer": "/sɛd/",
+    "explanation": "نکته تلفظی مهم: واژه said بر خلاف say (/seɪ/) به صورت /sɛd/ تلفظ می‌شود."
+  },
+  {
+    "id": 13,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "How do verbs like 'meet', 'feed', and 'lead' form their past tenses?",
+    "options": [
+      "By shortening the long vowel sound from /iː/ to /ɛ/ (met, fed, led).",
+      "By simply adding an '-ed' suffix to the root.",
+      "By keeping the long vowel and adding a final 't'.",
+      "By changing their initial consonant cluster."
+    ],
+    "answer": "By shortening the long vowel sound from /iː/ to /ɛ/ (met, fed, led).",
+    "explanation": "افعال meet، feed و lead واکهٔ بلند /iː/ را کوتاه کرده و به /ɛ/ تبدیل می‌کنند (met, fed, led)."
+  },
+  {
+    "id": 14,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'lead' becomes _____ in the past tense (often misspelled as 'lead' due to confusion with the metal).",
+    "options": [],
+    "answer": "led",
+    "explanation": "گذشتهٔ فعل lead به شکل led نوشته می‌شود؛ خطای املایی رایج نوشتن آن به صورت lead (مشابه فلز سرب) است."
+  },
+  {
+    "id": 15,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which group of verbs forms the past tense by simply converting a final '-d' into '-t'?",
+    "options": [
+      "send, spend, lend, build",
+      "mean, deal, dream, hear",
+      "sing, ring, spring, sink",
+      "blow, grow, know, throw"
+    ],
+    "answer": "send, spend, lend, build",
+    "explanation": "افعال send (sent)، spend (spent)، lend (lent) و build (built) با تبدیل حرف نهایی d به t شکل گذشته و مفعول را می‌سازند."
+  },
+  {
+    "id": 16,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The past simple form of 'hear' adds a 'd' and alters the vowel pronunciation to /hɜːrd/; its spelling is _____.",
+    "options": [],
+    "answer": "heard",
+    "explanation": "گذشتهٔ hear به صورت heard نوشته می‌شود و واکهٔ آن کوتاه و مرکزی می‌شود."
+  },
+  {
+    "id": 17,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "What is unique about verbs such as 'learn' and 'dream' in modern English test contexts?",
+    "options": [
+      "They accept both irregular forms (learnt, dreamt) and regular forms (learned, dreamed).",
+      "They must always be treated strictly as regular verbs.",
+      "They drop their root vowels completely in the participle.",
+      "Their past participle differs completely from their past simple."
+    ],
+    "answer": "They accept both irregular forms (learnt, dreamt) and regular forms (learned, dreamed).",
+    "explanation": "افعالی مثل learn و dream هر دو حالت بی‌قاعده (-t) و باقاعده (-ed) را در کاربردهای استاندارد پذیرا هستند."
+  },
+  {
+    "id": 18,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'deal' changes its vowel in the past simple and participle to become _____.",
+    "options": [],
+    "answer": "dealt",
+    "explanation": "گذشتهٔ deal به صورت dealt نوشته و با واکهٔ کوتاه تلفظ می‌شود."
+  },
+  {
+    "id": 19,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which of the following verbs follows the i → u vowel mutation in its past forms?",
+    "options": [
+      "dig (dug)",
+      "drive (drove)",
+      "give (gave)",
+      "write (wrote)"
+    ],
+    "answer": "dig (dug)",
+    "explanation": "فعل dig با تبدیل واکهٔ i به u به dug تبدیل می‌شود، در حالی که بقیه الگوهای متفاوتی دارند."
+  },
+  {
+    "id": 20,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The past simple form of 'win' shifts phonologically to /wʌn/ and is written as _____.",
+    "options": [],
+    "answer": "won",
+    "explanation": "گذشتهٔ win به صورت won نوشته می‌شود و هم‌صدا با one (/wʌn/) تلفظ می‌گردد."
+  },
+  {
+    "id": 21,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "How does the verb 'wind' (/waɪnd/) meaning 'to twist or turn' differ in the past from the noun 'wind' (/wɪnd/)?",
+    "options": [
+      "The verb 'wind' becomes 'wound' (/waʊnd/) in the past, matching the -ind to -ound pattern.",
+      "The verb 'wind' becomes 'winded' in all contexts.",
+      "The verb 'wind' is invariant and remains 'wind'.",
+      "The verb 'wind' becomes 'wound' pronounced as /wuːnd/."
+    ],
+    "answer": "The verb 'wind' becomes 'wound' (/waʊnd/) در گذشته، matching the -ind to -ound pattern.",
+    "explanation": "فعل wind (/waɪnd/) طبق الگوی -ind به -ound به wound تبدیل می‌شود (با زخم wound /wuːnd/ اشتباه نشود)."
+  },
+  {
+    "id": 22,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'find' transforms into the past form _____ according to the -ind → -ound pattern.",
+    "options": [],
+    "answer": "found",
+    "explanation": "فعل find در گذشته و اسم مفعول به صورت found تغییر شکل می‌دهد."
+  },
+  {
+    "id": 23,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which verb pairs both adopt the -and → -ood shift in their past simple forms?",
+    "options": [
+      "stand (stood) / understand (understood)",
+      "bind (bound) / grind (ground)",
+      "hang (hung) / strike (struck)",
+      "hold (held) / shoot (shot)"
+    ],
+    "answer": "stand (stood) / understand (understood)",
+    "explanation": "افعال stand و understand هر دو طبق الگوی -and به -ood به stood و understood تبدیل می‌شوند."
+  },
+  {
+    "id": 24,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The past simple and past participle form of 'lose' with a single 'o' is _____.",
+    "options": [],
+    "answer": "lost",
+    "explanation": "گذشتهٔ lose به صورت lost است (با صفت loose با دو o اشتباه نشود)."
+  },
+  {
+    "id": 25,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "A hunter shot at the target. What is the base infinitive form of 'shot'?",
+    "options": [
+      "shoot",
+      "shot",
+      "shut",
+      "sheet"
+    ],
+    "answer": "shoot",
+    "explanation": "شکل پایهٔ shot فعل shoot (الگوی A-B-B) است."
+  },
+  {
+    "id": 26,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "In the A-B-B group, the past form of 'hold' is _____.",
+    "options": [],
+    "answer": "held",
+    "explanation": "گذشته و اسم مفعول hold برابر با held است."
+  },
+  {
+    "id": 27,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which verb sequence correctly represents the classic i → a → u gradation (A-B-C ablaut series)?",
+    "options": [
+      "sing, sang, sung",
+      "bring, brought, brought",
+      "keep, kept, kept",
+      "fall, fell, fallen"
+    ],
+    "answer": "sing, sang, sung",
+    "explanation": "سلسلهٔ i → a → u دقیقاً در sing-sang-sung، drink-drank-drunk و begin-began-begun پیاده می‌شود."
+  },
+  {
+    "id": 28,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The past simple form of 'swim' according to the i → a → u pattern is _____.",
+    "options": [],
+    "answer": "swam",
+    "explanation": "در الگوی i-a-u، گذشتهٔ swim به swam و اسم مفعول آن به swum تبدیل می‌شود."
+  },
+  {
+    "id": 29,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "In the sentence 'The ship has _____ to the bottom of the sea', which form is grammatically mandatory?",
+    "options": [
+      "sunk (past participle)",
+      "sank (past simple)",
+      "sink (infinitive)",
+      "sinked (regularized form)"
+    ],
+    "answer": "sunk (past participle)",
+    "explanation": "بعد از فعل کمکی has در زمان حال کامل، نیاز به اسم مفعول (sunk) است، در حالی که sank زمان گذشته ساده است."
+  },
+  {
+    "id": 30,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The past simple of 'begin' is 'began', and its past participle form is _____.",
+    "options": [],
+    "answer": "begun",
+    "explanation": "اسم مفعول فعل begin در الگوی i-a-u برابر با begun است."
+  },
+  {
+    "id": 31,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which of the following sentences correctly uses the A-B-C pattern for the verb 'eat'?",
+    "options": [
+      "She ate breakfast early, and she has already eaten lunch.",
+      "She eaten breakfast early, and she has already ate lunch.",
+      "She eat breakfast early, and she has already eaten lunch.",
+      "She ate breakfast early, and she has already eat lunch."
+    ],
+    "answer": "She ate breakfast early, and she has already eaten lunch.",
+    "explanation": "فعل eat جزو الگوی A-B-C است: شکل پایه eat، گذشته ساده ate، و اسم مفعول eaten است."
+  },
+  {
+    "id": 32,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "In the sentence 'He _____ his car into the garage yesterday', the past simple of 'drive' is _____.",
+    "options": [],
+    "answer": "drove",
+    "explanation": "گذشته سادهٔ فعل drive در الگوی A-B-C برابر با drove است (و اسم مفعول آن driven است)."
+  },
+  {
+    "id": 33,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "What is the crucial spelling difference in the past participle form between 'ride' (ridden) and 'write' (written)?",
+    "options": [
+      "'ridden' doubles the 'd' before '-en', whereas 'written' doubles the 't' before '-en'.",
+      "Both double the letter 'n' at the end.",
+      "Neither changes its middle consonant.",
+      "'written' doubles the 'r' while 'ridden' doubles the 'd'."
+    ],
+    "answer": "'ridden' doubles the 'd' before '-en', whereas 'written' doubles the 't' before '-en'.",
+    "explanation": "نکته املایی مهم: در اسم مفعول ride حرف d دوتا می‌شود (ridden) و در write حرف t دوتا می‌شود (written)."
+  },
+  {
+    "id": 34,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "When stating that someone gave a presentation, the past simple form of 'give' is _____.",
+    "options": [],
+    "answer": "gave",
+    "explanation": "فعل give در زمان گذشته ساده به gave و در اسم مفعول به given تبدیل می‌شود."
+  },
+  {
+    "id": 35,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "A learner writes: 'The glass was broke during the move.' What is the precise grammatical and morphological correction needed here?",
+    "options": [
+      "Change 'broke' to 'broken' because passive voice requires the past participle form.",
+      "Change 'broke' to 'brake' as it's a regular past tense.",
+      "Change 'was' to 'were' and keep 'broke'.",
+      "No correction is needed; 'broke' is correct in passive voice."
+    ],
+    "answer": "Change 'broke' to 'broken' because passive voice requires the past participle form.",
+    "explanation": "ساختار مجهول (was ...) به اسم مفعول (past participle) نیاز دارد؛ شکل مناسب برای break در این جایگاه broken است نه گذشته سادهٔ broke."
+  },
+  {
+    "id": 36,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'speak' changes its vowel in the past simple to 'spoke' and its past participle with the '-en' suffix becomes _____.",
+    "options": [],
+    "answer": "spoken",
+    "explanation": "اسم مفعول speak پس از تغییر واکه و افزودن پسوند en به spoken تبدیل می‌شود."
+  },
+  {
+    "id": 37,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which of the following verb sets all belong to the A-B-C pattern featuring a vowel shift and the '-en' / '-n' suffix in their past participle?",
+    "options": [
+      "speak, break, choose, freeze",
+      "cut, put, let, shut",
+      "bring, buy, catch, teach",
+      "send, spend, build, lend"
+    ],
+    "answer": "speak, break, choose, freeze",
+    "explanation": "افعال speak، break، choose و freeze همگی جزو افعال سه‌شکلی A-B-C هستند که با تغییر واکه و پسوند -en/-n ساخته می‌شوند."
+  },
+  {
+    "id": 38,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "In the sentence 'She _____ up early this morning', the past simple of 'wake' is _____.",
+    "options": [],
+    "answer": "woke",
+    "explanation": "گذشتهٔ سادهٔ فعل wake برابر با woke است (و اسم مفعول آن woken می‌شود)."
+  },
+  {
+    "id": 39,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Why is 'shake' considered an A-B-C verb rather than A-B-B?",
+    "options": [
+      "Because its past simple is 'shook' and its past participle is 'shaken', with all three forms being entirely distinct.",
+      "Because all three forms (shake, shake, shake) are identical.",
+      "Because its past simple and past participle are both 'shook'.",
+      "Because it takes a regular '-ed' suffix."
+    ],
+    "answer": "Because its past simple is 'shook' and its past participle is 'shaken', with all three forms being entirely distinct.",
+    "explanation": "فعل shake سه شکل متمایز دارد: shake (پایه)، shook (گذشته) و shaken (اسم مفعول)، بنابراین در دستهٔ A-B-C قرار می‌گیرد."
+  },
+  {
+    "id": 40,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'fall' changes to 'fell' in the past tense, and its past participle takes an '-en' suffix to become _____.",
+    "options": [],
+    "answer": "fallen",
+    "explanation": "اسم مفعول فعل fall با گرفتن پسوند en به fallen تبدیل می‌شود."
+  },
+  {
+    "id": 41,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which of the following sentences correctly applies the -ew / -own pattern for the verb 'fly'?",
+    "options": [
+      "The bird flew away, and many birds have flown south for the winter.",
+      "The bird flyed away, and many birds have flyed south.",
+      "The bird flown away, and many birds have flew south.",
+      "The bird flew away, and many birds have flyn south."
+    ],
+    "answer": "The bird flew away, and many birds have flown south for the winter.",
+    "explanation": "فعل fly در گذشته ساده flew و در اسم مفعول flown می‌شود (الگوی -ew به -own)."
+  },
+  {
+    "id": 42,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "In the sentence 'He _____ a beautiful picture in art class yesterday', the past simple of 'draw' is _____.",
+    "options": [],
+    "answer": "drew",
+    "explanation": "فعل draw در گذشته ساده به drew (و در اسم مفعول به drawn) تبدیل می‌شود."
+  },
+  {
+    "id": 43,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "A student writes: 'I knew the answer yesterday.' Why is 'knew' correct according to the -ew / -own pattern of 'know'?",
+    "options": [
+      "Because 'know' changes its vowel sound and takes the '-ew' form (knew) in the past simple.",
+      "Because 'know' is a regular verb taking '-ed'.",
+      "Because 'know' belongs to the A-A-A identical pattern.",
+      "Because 'knew' is the past participle form."
+    ],
+    "answer": "Because 'know' changes its vowel sound and takes the '-ew' form (knew) in the past simple.",
+    "explanation": "فعل know در گذشته ساده به knew (با پسوند -ew) و در اسم مفعول به known (با پسوند -own) تبدیل می‌شود."
+  },
+  {
+    "id": 44,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The auxiliary/modal verb 'be' in the past simple has two forms depending on the subject (singular/plural), which are _____ and _____.",
+    "options": [],
+    "answer": "was / were",
+    "explanation": "فعل be در زمان گذشته برای مفرد was و برای جمع (و ضمایر you/we/they) were است."
+  },
+  {
+    "id": 45,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which of the following sentences highlights the exact past and participle forms of the foundational verb 'go'?",
+    "options": [
+      "She went to the library yesterday and has already gone home.",
+      "She goed to the library yesterday and has already goed home.",
+      "She went to the library yesterday and has already went home.",
+      "She gone to the library yesterday and has already went home."
+    ],
+    "answer": "She went to the library yesterday and has already gone home.",
+    "explanation": "گذشتهٔ فعل go برابر با went و اسم مفعول آن gone است (برخلاف گذشتهٔ کاذب goed)."
+  },
+  {
+    "id": 46,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "When referring to giving birth (e.g., she was _____ in Tehran), the correct past participle form 'born' differs by lacking the letter 'e' compared to the past participle of 'bear' (which means تحمل کردن) -> _____.",
+    "options": [],
+    "answer": "borne",
+    "explanation": "برای معنای تحمل کردن از borne (با e) و برای تولد از born (بدون e) استفاده می‌شود."
+  },
+  {
+    "id": 47,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "What is the key lexical distinction between 'lay' (laid) and 'lie' (lay / lain) meaning 'to recline'?",
+    "options": [
+      "'lay' is a transitive verb meaning to place/put (past: laid), whereas 'lie' is an intransitive verb meaning to recline (past: lay, participle: lain).",
+      "Both are identical verbs with no difference in meaning.",
+      "'lay' is regular while 'lie' means to tell an untruth with irregular forms.",
+      "'lie' always takes the past simple 'lied'."
+    ],
+    "answer": "'lay' is a transitive verb meaning to place/put (past: laid), whereas 'lie' is an intransitive verb meaning to recline (past: lay, participle: lain).",
+    "explanation": "فعل lay (قراردادن) متعدی است و گذشتهٔ آن laid است، در حالی که lie (دراز کشیدن) لازم است و گذشتهٔ آن lay و اسم مفعولش lain است."
+  },
+  {
+    "id": 48,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "In American English, the past participle of 'get' is frequently rendered as _____ (whereas British English typically uses 'got').",
+    "options": [],
+    "answer": "gotten",
+    "explanation": "اسم مفعول get در انگلیسی آمریکایی gotten و در انگلیسی بریتانیایی got است."
+  },
+  {
+    "id": 49,
+    "level": "medium",
+    "type": "multiple_choice",
+    "question": "Which of the following sentences correctly utilizes the past form of 'wear'?",
+    "options": [
+      "She wore a beautiful blue dress to the party last night.",
+      "She weared a beautiful blue dress to the party last night.",
+      "She worn a beautiful blue dress to the party last night.",
+      "She wear a beautiful blue dress to the party last night."
+    ],
+    "answer": "She wore a beautiful blue dress to the party last night.",
+    "explanation": "گذشتهٔ سادهٔ فعل wear برابر با wore است (و اسم مفعول آن worn می‌باشد)."
+  },
+  {
+    "id": 50,
+    "level": "medium",
+    "type": "fill_blank",
+    "question": "The verb 'see' changes in the past simple to 'saw' and in the past participle to _____.",
+    "options": [],
+    "answer": "seen",
+    "explanation": "اسم مفعول فعل see برابر با seen است."
+  }
+]

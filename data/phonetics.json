@@ -1,0 +1,1407 @@
+{
+  "cut": {
+    "ipa": [
+      "/kʌt/",
+      "/kʌt/",
+      "/kʌt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "put": {
+    "ipa": [
+      "/pʊt/",
+      "/pʊt/",
+      "/pʊt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "let": {
+    "ipa": [
+      "/lɛt/",
+      "/lɛt/",
+      "/lɛt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "hit": {
+    "ipa": [
+      "/hɪt/",
+      "/hɪt/",
+      "/hɪt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "hurt": {
+    "ipa": [
+      "/hɝt/",
+      "/hɝt/",
+      "/hɝt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "cost": {
+    "ipa": [
+      "/kɔst/",
+      "/kɔst/",
+      "/kɔst/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "set": {
+    "ipa": [
+      "/sɛt/",
+      "/sɛt/",
+      "/sɛt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "shut": {
+    "ipa": [
+      "/ʃʌt/",
+      "/ʃʌt/",
+      "/ʃʌt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "spread": {
+    "ipa": [
+      "/sprɛd/",
+      "/sprɛd/",
+      "/sprɛd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "split": {
+    "ipa": [
+      "/splɪt/",
+      "/splɪt/",
+      "/splɪt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "burst": {
+    "ipa": [
+      "/bɝst/",
+      "/bɝst/",
+      "/bɝst/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "cast": {
+    "ipa": [
+      "/kæst/",
+      "/kæst/",
+      "/kæst/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "shed": {
+    "ipa": [
+      "/ʃɛd/",
+      "/ʃɛd/",
+      "/ʃɛd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "upset": {
+    "ipa": [
+      "/ʌpˈsɛt/",
+      "/ʌpˈsɛt/",
+      "/ʌpˈsɛt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "read": {
+    "ipa": [
+      "/riːd/",
+      "/rɛd/",
+      "/rɛd/"
+    ],
+    "tts_override": [
+      null,
+      "red",
+      "red"
+    ],
+    "note": "املای گذشته و اسم مفعول ثابت می‌ماند، اما تلفظ آن‌ها /rɛd/ مانند red است."
+  },
+  "come": {
+    "ipa": [
+      "/kʌm/",
+      "/keɪm/",
+      "/kʌm/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "become": {
+    "ipa": [
+      "/bɪˈkʌm/",
+      "/bɪˈkeɪm/",
+      "/bɪˈkʌm/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "overcome": {
+    "ipa": [
+      "/ˌoʊvɚˈkʌm/",
+      "/ˌoʊvɚˈkeɪm/",
+      "/ˌoʊvɚˈkʌm/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "run": {
+    "ipa": [
+      "/rʌn/",
+      "/ræn/",
+      "/rʌn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "outrun": {
+    "ipa": [
+      "/ˌaʊtˈrʌn/",
+      "/ˌaʊtˈræn/",
+      "/ˌaʊtˈrʌn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "bring": {
+    "ipa": [
+      "/brɪŋ/",
+      "/brɔt/",
+      "/brɔt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "buy": {
+    "ipa": [
+      "/baɪ/",
+      "/bɔt/",
+      "/bɔt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "fight": {
+    "ipa": [
+      "/faɪt/",
+      "/fɔt/",
+      "/fɔt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "think": {
+    "ipa": [
+      "/θɪŋk/",
+      "/θɔt/",
+      "/θɔt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "seek": {
+    "ipa": [
+      "/siːk/",
+      "/sɔk/",
+      "/sɔk/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "catch": {
+    "ipa": [
+      "/kætʃ/",
+      "/kɔtʃ/",
+      "/kɔtʃ/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "teach": {
+    "ipa": [
+      "/tiːtʃ/",
+      "/tɔtʃ/",
+      "/tɔtʃ/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "keep": {
+    "ipa": [
+      "/kiːp/",
+      "/kɛpt/",
+      "/kɛpt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "sleep": {
+    "ipa": [
+      "/sliːp/",
+      "/slɛpt/",
+      "/slɛpt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "sweep": {
+    "ipa": [
+      "/swiːp/",
+      "/swɛpt/",
+      "/swɛpt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "sell": {
+    "ipa": [
+      "/sɛl/",
+      "/soʊld/",
+      "/soʊld/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "tell": {
+    "ipa": [
+      "/tɛl/",
+      "/toʊld/",
+      "/toʊld/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "pay": {
+    "ipa": [
+      "/peɪ/",
+      "/peɪd/",
+      "/peɪd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "say": {
+    "ipa": [
+      "/seɪ/",
+      "/sɛd/",
+      "/sɛd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "meet": {
+    "ipa": [
+      "/miːt/",
+      "/mɛt/",
+      "/mɛt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "feed": {
+    "ipa": [
+      "/fiːd/",
+      "/fɛd/",
+      "/fɛd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "lead": {
+    "ipa": [
+      "/liːd/",
+      "/lɛd/",
+      "/lɛd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "فعل lead با /liːd/ تلفظ می‌شود؛ گذشته و اسم مفعول led با /lɛd/ است."
+  },
+  "mean": {
+    "ipa": [
+      "/miːn/",
+      "/mɛnt/",
+      "/mɛnt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "deal": {
+    "ipa": [
+      "/diːl/",
+      "/dɛlt/",
+      "/dɛlt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "dream": {
+    "ipa": [
+      "/driːm/",
+      "/drɛmt/",
+      "/drɛmt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "صورت‌های dreamed و dreamt هر دو رایج‌اند؛ dreamt معمولاً کوتاه‌تر تلفظ می‌شود."
+  },
+  "learn": {
+    "ipa": [
+      "/lɝn/",
+      "/lɝnd/",
+      "/lɝnd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "صورت‌های learned و learnt هر دو پذیرفته‌اند؛ املای بریتانیایی اغلب learnt است."
+  },
+  "send": {
+    "ipa": [
+      "/sɛnd/",
+      "/sɛnt/",
+      "/sɛnt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "spend": {
+    "ipa": [
+      "/spɛnd/",
+      "/spɛnt/",
+      "/spɛnt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "lend": {
+    "ipa": [
+      "/lɛnd/",
+      "/lɛnt/",
+      "/lɛnt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "build": {
+    "ipa": [
+      "/bɪld/",
+      "/bɪlt/",
+      "/bɪlt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "hear": {
+    "ipa": [
+      "/hɪr/",
+      "/hɝd/",
+      "/hɝd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "spin": {
+    "ipa": [
+      "/spɪn/",
+      "/spæn/",
+      "/spʌn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "win": {
+    "ipa": [
+      "/wɪn/",
+      "/wʌn/",
+      "/wʌn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "dig": {
+    "ipa": [
+      "/dɪɡ/",
+      "/dæɡ/",
+      "/dæɡ/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "stick": {
+    "ipa": [
+      "/stɪk/",
+      "/stʌk/",
+      "/stʌk/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "strike": {
+    "ipa": [
+      "/straɪk/",
+      "/strʌk/",
+      "/strʌk/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "hang": {
+    "ipa": [
+      "/hæŋ/",
+      "/hæŋ/",
+      "/hæŋ/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "برای آویزان‌کردن معمولاً hung به‌کار می‌رود؛ hanged در معنای اعدام رایج است."
+  },
+  "find": {
+    "ipa": [
+      "/faɪnd/",
+      "/faʊnd/",
+      "/faʊnd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "bind": {
+    "ipa": [
+      "/baɪnd/",
+      "/baʊnd/",
+      "/baʊnd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "grind": {
+    "ipa": [
+      "/ɡraɪnd/",
+      "/ɡraʊnd/",
+      "/ɡraʊnd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "wind": {
+    "ipa": [
+      "/waɪnd/",
+      "/waʊnd/",
+      "/waʊnd/"
+    ],
+    "tts_override": [
+      "wynd",
+      null,
+      null
+    ],
+    "note": "فعل wind به معنی پیچاندن با /waɪnd/ تلفظ می‌شود و با اسم wind هم‌نویسه است."
+  },
+  "stand": {
+    "ipa": [
+      "/stænd/",
+      "/stʊd/",
+      "/stʊd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "understand": {
+    "ipa": [
+      "/ˌʌndɚˈstænd/",
+      "/ˌʌndɚˈstʊd/",
+      "/ˌʌndɚˈstʊd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "hold": {
+    "ipa": [
+      "/hoʊld/",
+      "/hɛld/",
+      "/hɛld/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "leave": {
+    "ipa": [
+      "/liːv/",
+      "/lɛft/",
+      "/lɛft/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "lose": {
+    "ipa": [
+      "/luːz/",
+      "/lɔst/",
+      "/lɔst/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "shoot": {
+    "ipa": [
+      "/ʃuːt/",
+      "/ʃɑt/",
+      "/ʃɑt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "begin": {
+    "ipa": [
+      "/bɪˈɡɪn/",
+      "/bɪˈɡæn/",
+      "/bɪˈɡʌn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "drink": {
+    "ipa": [
+      "/drɪŋk/",
+      "/dræŋk/",
+      "/drʌŋk/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "sing": {
+    "ipa": [
+      "/sɪŋ/",
+      "/sæŋ/",
+      "/sʌŋ/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "ring": {
+    "ipa": [
+      "/rɪŋ/",
+      "/ræŋ/",
+      "/rʌŋ/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "swim": {
+    "ipa": [
+      "/swɪm/",
+      "/swæm/",
+      "/swʌm/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "sink": {
+    "ipa": [
+      "/sɪŋk/",
+      "/sæŋk/",
+      "/sʌŋk/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "spring": {
+    "ipa": [
+      "/sprɪŋ/",
+      "/spræŋ/",
+      "/sprʌŋ/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "shrink": {
+    "ipa": [
+      "/ʃrɪŋk/",
+      "/ʃræŋk/",
+      "/ʃrʌŋk/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "stink": {
+    "ipa": [
+      "/stɪŋk/",
+      "/stæŋk/",
+      "/stʌŋk/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "eat": {
+    "ipa": [
+      "/iːt/",
+      "/ɛt/",
+      "/ɛt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "fall": {
+    "ipa": [
+      "/fɔl/",
+      "/fɛlən/",
+      "/fɔlən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "give": {
+    "ipa": [
+      "/ɡɪv/",
+      "/ɡeɪv/",
+      "/ɡɪvən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "take": {
+    "ipa": [
+      "/teɪk/",
+      "/tʊk/",
+      "/teɪkən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "drive": {
+    "ipa": [
+      "/draɪv/",
+      "/droʊv/",
+      "/drɪvən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "ride": {
+    "ipa": [
+      "/raɪd/",
+      "/roʊd/",
+      "/rɪdən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "write": {
+    "ipa": [
+      "/raɪt/",
+      "/roʊt/",
+      "/rɪtən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "speak": {
+    "ipa": [
+      "/spiːk/",
+      "/spoʊk/",
+      "/spoʊkən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "break": {
+    "ipa": [
+      "/breɪk/",
+      "/broʊk/",
+      "/broʊkən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "steal": {
+    "ipa": [
+      "/stiːl/",
+      "/stoʊl/",
+      "/stoʊlən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "wake": {
+    "ipa": [
+      "/weɪk/",
+      "/woʊk/",
+      "/woʊkən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "choose": {
+    "ipa": [
+      "/tʃuːz/",
+      "/tʃoʊz/",
+      "/tʃoʊzən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "freeze": {
+    "ipa": [
+      "/friːz/",
+      "/froʊz/",
+      "/froʊzən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "shake": {
+    "ipa": [
+      "/ʃeɪk/",
+      "/ʃʊk/",
+      "/ʃeɪkən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "forsake": {
+    "ipa": [
+      "/fɔrˈseɪk/",
+      "/fɔrˈsʊk/",
+      "/fɔrˈseɪkən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "fly": {
+    "ipa": [
+      "/flaɪ/",
+      "/fluː/",
+      "/flʌn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "blow": {
+    "ipa": [
+      "/bloʊ/",
+      "/bluː/",
+      "/bloʊn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "draw": {
+    "ipa": [
+      "/drɔ/",
+      "/druː/",
+      "/drɔn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "grow": {
+    "ipa": [
+      "/ɡroʊ/",
+      "/ɡruː/",
+      "/ɡroʊn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "know": {
+    "ipa": [
+      "/noʊ/",
+      "/nuː/",
+      "/noʊn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "throw": {
+    "ipa": [
+      "/θroʊ/",
+      "/θruː/",
+      "/θroʊn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "show": {
+    "ipa": [
+      "/ʃoʊ/",
+      "/ʃoʊd/",
+      "/ʃoʊn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "گذشتهٔ show برابر showed است و اسم مفعول هم showed یا shown می‌آید."
+  },
+  "sew": {
+    "ipa": [
+      "/soʊ/",
+      "/suːd/",
+      "/soʊn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "گذشتهٔ sewed است؛ اسم مفعول sewn یا sewed به‌کار می‌رود."
+  },
+  "mow": {
+    "ipa": [
+      "/moʊ/",
+      "/moʊd/",
+      "/moʊn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "گذشتهٔ mowed است؛ اسم مفعول mown یا mowed به‌کار می‌رود."
+  },
+  "sow": {
+    "ipa": [
+      "/soʊ/",
+      "/soʊd/",
+      "/soʊn/"
+    ],
+    "tts_override": [
+      "so",
+      null,
+      null
+    ],
+    "note": "فعل sow با /soʊ/ تلفظ می‌شود؛ با sow به معنی خوک ماده (/saʊ/) هم‌نویسه است."
+  },
+  "be": {
+    "ipa": [
+      "/biː/",
+      "/wʌz/",
+      "/bɪn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "شکل‌ها کاملاً بی‌قاعده‌اند: be، was/were و been."
+  },
+  "do": {
+    "ipa": [
+      "/duː/",
+      "/dɪd/",
+      "/dʌn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "go": {
+    "ipa": [
+      "/ɡoʊ/",
+      "/wɛnt/",
+      "/ɡɔn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "گذشتهٔ go یعنی went از ریشه‌ای متفاوت آمده است."
+  },
+  "see": {
+    "ipa": [
+      "/siː/",
+      "/sɔ/",
+      "/s/",
+      "/iːn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "wear": {
+    "ipa": [
+      "/wɛr/",
+      "/wɔr/",
+      "/wɔrn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "tear": {
+    "ipa": [
+      "/tɛr/",
+      "/tɔr/",
+      "/tɔrn/"
+    ],
+    "tts_override": [
+      "tare",
+      null,
+      null
+    ],
+    "note": "فعل tear به معنی پاره‌کردن با /tɛr/ خوانده می‌شود؛ tear به معنی اشک با /tɪr/ است."
+  },
+  "swear": {
+    "ipa": [
+      "/swɛr/",
+      "/swɔr/",
+      "/swɔrn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": null
+  },
+  "bear": {
+    "ipa": [
+      "/bɛr/",
+      "/bɔr/",
+      "/bɔrn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "born صورت اسم مفعول در ساختارهای مربوط به تولد است؛ borne برای دیگر معناها به‌کار می‌رود."
+  },
+  "get": {
+    "ipa": [
+      "/ɡɛt/",
+      "/ɡɑt/",
+      "/ɡɑt/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "گذشته و اسم مفعول در انگلیسی آمریکایی معمولاً got است؛ gotten نیز در آمریکایی به‌کار می‌رود."
+  },
+  "beat": {
+    "ipa": [
+      "/biːt/",
+      "/biːtən/",
+      "/biːtən/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "گذشتهٔ beat بدون تغییر املایی و تلفظی است؛ اسم مفعول beaten است."
+  },
+  "lay": {
+    "ipa": [
+      "/leɪ/",
+      "/leɪd/",
+      "/leɪd/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "lay به معنی گذاشتن در گذشته و اسم مفعول laid می‌شود؛ با lay شکل گذشتهٔ lie هم‌نویسه است."
+  },
+  "lie": {
+    "ipa": [
+      "/laɪ/",
+      "/leɪ/",
+      "/leɪn/"
+    ],
+    "tts_override": [
+      null,
+      null,
+      null
+    ],
+    "note": "lie به معنی درازکشیدن در گذشته lay و در اسم مفعول lain می‌شود؛ با lay به معنی گذاشتن تفاوت دارد."
+  }
+}

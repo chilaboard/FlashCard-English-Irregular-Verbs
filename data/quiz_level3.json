@@ -1,0 +1,592 @@
+[
+  {
+    "id": 1,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "در گزارش آمده است: “By noon, the team had ___ the leak, but the pipe had ___ again by evening.” کدام جفت هر دو جای خالی را درست کامل می‌کند؟",
+    "options": [
+      "found / sprang",
+      "found / sprung",
+      "find / sprang",
+      "found / spring"
+    ],
+    "answer": "found / sprung",
+    "explanation": "پس از had به اسم مفعول نیاز است: find → found؛ در جمله دوم هم had از sprung پشتیبانی می‌کند. sprang گذشته سادهٔ spring است، نه اسم مفعول."
+  },
+  {
+    "id": 2,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله فعل «دراز کشیدن» را با شکل‌های درست به کار می‌برد؟",
+    "options": [
+      "Yesterday she lay down; she has lain there for an hour.",
+      "Yesterday she laid down; she has laid there for an hour.",
+      "Yesterday she lay down; she has laid there for an hour.",
+      "Yesterday she lied down; she has lain there for an hour."
+    ],
+    "answer": "Yesterday she lay down; she has lain there for an hour.",
+    "explanation": "lie به معنی دراز کشیدن در گذشته lay و اسم مفعولش lain است. laid شکل‌های lay به معنی گذاشتن است و lied یعنی دروغ گفت."
+  },
+  {
+    "id": 3,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام گزینه در جملهٔ مجهول درست است؟ “The documents were ___ before the meeting.”",
+    "options": [
+      "wrote",
+      "written",
+      "wrote down",
+      "writing"
+    ],
+    "answer": "written",
+    "explanation": "مجهول با be + اسم مفعول ساخته می‌شود: write–wrote–written. Wrote گذشتهٔ ساده است و پس از were در این ساختار نمی‌آید."
+  },
+  {
+    "id": 4,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "ویرایشگر می‌گوید «او دو بار گفت و یک بار هم حرفش را تکرار کرده بود». کدام عبارت درست است؟",
+    "options": [
+      "He said it twice and had say it once before.",
+      "He said it twice and had said it once before.",
+      "He said it twice and had told it once before.",
+      "He has say it twice and had said it once before."
+    ],
+    "answer": "He said it twice and had said it once before.",
+    "explanation": "say به said/said می‌رود؛ بعد از had اسم مفعول said می‌آید. tell معمولاً مفعول شخص می‌گیرد یا در ساختاری مثل tell a story استفاده می‌شود."
+  },
+  {
+    "id": 5,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله برای «او کتاب را روی میز گذاشت و آنجا باقی مانده است» درست است؟",
+    "options": [
+      "She laid the book there, and it has lain there ever since.",
+      "She lay the book there, and it has laid there ever since.",
+      "She laid the book there, and it has laid there ever since.",
+      "She has laid there the book yesterday."
+    ],
+    "answer": "She laid the book there, and it has lain there ever since.",
+    "explanation": "lay به معنی گذاشتن: laid/laid؛ lie به معنی قرار داشتن یا دراز کشیدن: lay/lain. فاعل کتاب خودش در جای خود قرار دارد، پس در بخش دوم lie لازم است."
+  },
+  {
+    "id": 6,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جفت در بافت جمله‌ها درست است؟ “I ___ the bell once, then it ___ again.”",
+    "options": [
+      "rang / rung",
+      "rung / rang",
+      "rang / rang",
+      "ringed / rang"
+    ],
+    "answer": "rang / rang",
+    "explanation": "گذشتهٔ سادهٔ ring برابر rang است. rung اسم مفعول است و برای perfect یا مجهول به کار می‌رود؛ تکرار رخداد در گذشتهٔ ساده rang می‌خواهد."
+  },
+  {
+    "id": 7,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله با معنای «تا پیش از رسیدن ما، غذا را خورده بودند» درست است؟",
+    "options": [
+      "They had ate before we arrived.",
+      "They had eaten before we arrived.",
+      "They have ate before we arrived.",
+      "They had eat before we arrived."
+    ],
+    "answer": "They had eaten before we arrived.",
+    "explanation": "ساختار گذشتهٔ کامل had + اسم مفعول است؛ eat–ate–eaten. Ate گذشتهٔ ساده است."
+  },
+  {
+    "id": 8,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله تفاوت «دزدیدن» و «گفتن» را درست نشان می‌دهد؟",
+    "options": [
+      "The watch was stole, and the witness spoke.",
+      "The watch was stolen, and the witness spoke.",
+      "The watch was stolen, and the witness spoken.",
+      "The watch was steal, and the witness spoke."
+    ],
+    "answer": "The watch was stolen, and the witness spoke.",
+    "explanation": "مجهول steal به stolen نیاز دارد؛ spoke گذشتهٔ سادهٔ speak است و در جملهٔ معلوم درست است."
+  },
+  {
+    "id": 9,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "در جملهٔ “She ___ the parcel yesterday and has ___ it safely ever since”، کدام پاسخ درست است؟",
+    "options": [
+      "held / held",
+      "hold / hold",
+      "held / hold",
+      "hold / held"
+    ],
+    "answer": "held / held",
+    "explanation": "hold در گذشته و اسم مفعول هر دو held است. قید yesterday گذشتهٔ ساده می‌طلبد و has اسم مفعول."
+  },
+  {
+    "id": 10,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام مورد دو شکل متفاوت برای فعل «آویختن» و معنای گمراه‌کنندهٔ «اعدام کردن» را رعایت می‌کند؟",
+    "options": [
+      "He hanged the picture; the criminal was hung.",
+      "He hung the picture; the criminal was hanged.",
+      "He hung the picture; the criminal was hung.",
+      "He hanged the picture; the criminal was hanged."
+    ],
+    "answer": "He hung the picture; the criminal was hanged.",
+    "explanation": "برای آویختن شیء، صورت معمول hang–hung–hung است؛ در معنای اعدام کردن، صورت معیار سنتی hanged به کار می‌رود. کارت ورودی صورت آویختن را می‌آورد."
+  },
+  {
+    "id": 11,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله کاربرد درست اسم مفعول‌های bear را نشان می‌دهد؟",
+    "options": [
+      "She was born in May, and has borne the burden well.",
+      "She was borne in May, and has born the burden well.",
+      "She was born in May, and has born the burden well.",
+      "She was bore in May, and has borne the burden well."
+    ],
+    "answer": "She was born in May, and has borne the burden well.",
+    "explanation": "born صورت تثبیت‌شده برای تولد است؛ borne برای حمل یا تحمل کردن. پس از has اسم مفعول borne لازم است."
+  },
+  {
+    "id": 12,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام گزینه بهترین تکمیل جمله است؟ “The glass ___, but no one was hurt.”",
+    "options": [
+      "break",
+      "broke",
+      "broken",
+      "was broke"
+    ],
+    "answer": "broke",
+    "explanation": "جمله معلوم و گذشتهٔ ساده است؛ break–broke–broken. Broken به فعل کمکی نیاز دارد، مانند was broken."
+  },
+  {
+    "id": 13,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام عبارت را باید برای معنی «تا حالا سه نامه نوشته‌ام» انتخاب کرد؟",
+    "options": [
+      "I wrote three letters so far.",
+      "I have wrote three letters so far.",
+      "I have written three letters so far.",
+      "I had written three letters so far."
+    ],
+    "answer": "I have written three letters so far.",
+    "explanation": "با have و بازه‌ای که تا اکنون امتداد دارد، اسم مفعول written می‌آید؛ wrote گذشتهٔ ساده است."
+  },
+  {
+    "id": 14,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جفت شکل برای «کوک کردن ساعت» در دو جمله درست است؟ “He ___ the clock yesterday; he has ___ it every morning.”",
+    "options": [
+      "winded / winded",
+      "wound / wound",
+      "wound / winded",
+      "wind / wound"
+    ],
+    "answer": "wound / wound",
+    "explanation": "wind به معنی پیچیدن یا کوک کردن، گذشته و اسم مفعول wound دارد؛ املایش با wound به معنی زخم یکسان است اما تلفظ متفاوت است."
+  },
+  {
+    "id": 15,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام گزینه در جملهٔ مجهول درست است؟ “The prize was ___ to the youngest finalist.”",
+    "options": [
+      "gave",
+      "given",
+      "give",
+      "giving"
+    ],
+    "answer": "given",
+    "explanation": "ساخت مجهول was + اسم مفعول لازم دارد: give–gave–given. Gave گذشتهٔ ساده است."
+  },
+  {
+    "id": 16,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام عبارت شکل‌های drive را در هر دو زمان درست به کار می‌برد؟",
+    "options": [
+      "She drove home and has driven this route before.",
+      "She driven home and has drove this route before.",
+      "She drove home and has drove this route before.",
+      "She drived home and has driven this route before."
+    ],
+    "answer": "She drove home and has driven this route before.",
+    "explanation": "drove گذشتهٔ ساده و driven اسم مفعول است. پس از has باید driven بیاید."
+  },
+  {
+    "id": 17,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام گزینه دقیقاً جملهٔ درست را می‌سازد؟ “The alarm ___ me, and I ___ awake immediately.”",
+    "options": [
+      "woke / woke",
+      "woken / woke",
+      "woke / woken",
+      "waked / woken"
+    ],
+    "answer": "woke / woke",
+    "explanation": "هر دو رخداد گذشتهٔ ساده‌اند: wake–woke–woken. Woken تنها به عنوان اسم مفعول در perfect یا مجهول می‌آید."
+  },
+  {
+    "id": 18,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله به‌درستی از «ضربه زدن» و «شکست دادن» استفاده می‌کند؟",
+    "options": [
+      "They beat the champions, and the record has been beaten.",
+      "They beaten the champions, and the record has been beat.",
+      "They beat the champions, and the record has been beat.",
+      "They beat the champions, and the record was beat."
+    ],
+    "answer": "They beat the champions, and the record has been beaten.",
+    "explanation": "گذشتهٔ سادهٔ beat همچنان beat است؛ اما اسم مفعول beaten است. در perfect مجهول، has been beaten لازم است."
+  },
+  {
+    "id": 19,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله دربارهٔ فعل read درست است؟",
+    "options": [
+      "I read it yesterday and have read it twice since.",
+      "I read it yesterday and have readed it twice since.",
+      "I have read it yesterday and read it twice since.",
+      "I red it yesterday and have read it twice since."
+    ],
+    "answer": "I read it yesterday and have read it twice since.",
+    "explanation": "نوشتار هر سه شکل read یکسان است، اما گذشته و اسم مفعول با تلفظ /red/ هستند. در جملهٔ نخست، yesterday با گذشتهٔ ساده و since با حال کامل هماهنگ است."
+  },
+  {
+    "id": 20,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام گزینه تفاوت‌های choose و freeze را درست حفظ می‌کند؟",
+    "options": [
+      "chose/chosen و froze/frozen",
+      "chose/chose و froze/froze",
+      "chosen/chose و frozen/froze",
+      "choosed/chosen و freezed/frozen"
+    ],
+    "answer": "chose/chosen و froze/frozen",
+    "explanation": "گذشتهٔ ساده و اسم مفعول این دو یکسان نیستند: choose–chose–chosen و freeze–froze–frozen."
+  },
+  {
+    "id": 21,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "گزارش می‌گوید: “The river ___ overnight, and the water has ___ solid.” کدام گزینه درست است؟",
+    "options": [
+      "froze / frozen",
+      "frozen / froze",
+      "froze / froze",
+      "freeze / frozen"
+    ],
+    "answer": "froze / frozen",
+    "explanation": "رخداد نخست در گذشتهٔ ساده froze است؛ پس از has باید اسم مفعول frozen بیاید."
+  },
+  {
+    "id": 22,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله برای «او نامه را فرستاد و من آن را دریافت کردم» درست است؟",
+    "options": [
+      "She sent it, and I received it.",
+      "She sended it, and I received it.",
+      "She sent it, and I receiven it.",
+      "She send it, and I received it."
+    ],
+    "answer": "She sent it, and I received it.",
+    "explanation": "send در گذشته sent می‌شود؛ شکل آن با اسم مفعول نیز یکی است. فعل دوم با قاعدهٔ معمول ساخته شده است."
+  },
+  {
+    "id": 23,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "در کدام گزینه هر سه صورت فعل «سقوط کردن» به ترتیب پایه، گذشته، اسم مفعول آمده‌اند؟",
+    "options": [
+      "fall–fell–fallen",
+      "fall–fallen–fell",
+      "fell–fall–fallen",
+      "fall–fell–fell"
+    ],
+    "answer": "fall–fell–fallen",
+    "explanation": "fall فعل پایه است، fell گذشتهٔ ساده و fallen اسم مفعول؛ جابه‌جایی دو صورت آخر خطای رایج است."
+  },
+  {
+    "id": 24,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام گزینه «ترک کردن» را درست در گذشتهٔ ساده و «از دست دادن» را درست پس از have می‌آورد؟",
+    "options": [
+      "He left early and has lost his key.",
+      "He leaved early and has lost his key.",
+      "He left early and has lose his key.",
+      "He left early and has losed his key."
+    ],
+    "answer": "He left early and has lost his key.",
+    "explanation": "leave–left–left و lose–lost–lost؛ قید زمانی رخداد اول گذشتهٔ ساده می‌خواهد و have پیش از اسم مفعول lost می‌آید."
+  },
+  {
+    "id": 25,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جمله صورت درست «یاد گرفتن» را طبق الگوی کارت نشان می‌دهد؟",
+    "options": [
+      "She learnt the rule and has learnt it well.",
+      "She learn the rule and has learnt it well.",
+      "She learnt the rule and has learn it well.",
+      "She learned the rule and has learn it well."
+    ],
+    "answer": "She learnt the rule and has learnt it well.",
+    "explanation": "در دادهٔ کارت، شکل بریتانیایی learnt هم برای گذشته و هم اسم مفعول ثبت شده است. learned نیز گونهٔ رایج دیگری است، اما انتخاب‌های دیگر در فعل کمکی نادرست‌اند."
+  },
+  {
+    "id": 26,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام جفت جمله برای «آغاز کردن» درست است؟",
+    "options": [
+      "The show began late; it has begun now.",
+      "The show begun late; it has began now.",
+      "The show began late; it has began now.",
+      "The show begin late; it has begun now."
+    ],
+    "answer": "The show began late; it has begun now.",
+    "explanation": "begin–began–begun: گذشتهٔ ساده began است و پس از has اسم مفعول begun می‌آید."
+  },
+  {
+    "id": 27,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام عبارت برای «آن‌ها از پل گذشتند، اما پیش‌تر از رودخانه عبور کرده بودند» درست است؟",
+    "options": [
+      "They swam the bridge and had swum the river.",
+      "They swam across the bridge and had swum the river.",
+      "They swum across the bridge and had swam the river.",
+      "They swim across the bridge and had swum the river."
+    ],
+    "answer": "They swam across the bridge and had swum the river.",
+    "explanation": "swim–swam–swum؛ پس از had اسم مفعول swum لازم است. کاربرد معنایی عبور از پل با across بیان می‌شود."
+  },
+  {
+    "id": 28,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "گذشتهٔ سادهٔ فعل wind به معنی «کوک کردن» را بنویسید: “Yesterday, Maya ___ the clock.”",
+    "options": [],
+    "answer": "wound",
+    "explanation": "wind در این معنا فعل بی‌قاعده است و گذشته‌اش wound است؛ املای آن با اسم wound یکی است، اما معنی و تلفظ فرق می‌کند."
+  },
+  {
+    "id": 29,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “The report has ___ three possible causes”، اسم مفعول seek را بنویسید.",
+    "options": [],
+    "answer": "sought",
+    "explanation": "seek–sought–sought؛ پس از has باید شکل سوم بیاید، نه گذشتهٔ ساده‌ای متفاوت."
+  },
+  {
+    "id": 30,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "جای خالی را با اسم مفعول مناسب پر کنید: “The guests had ___ before the storm began.” (go)",
+    "options": [],
+    "answer": "gone",
+    "explanation": "go–went–gone؛ پس از had در گذشتهٔ کامل، gone می‌آید."
+  },
+  {
+    "id": 31,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “She ___ the table with a cloth before dinner”، گذشتهٔ سادهٔ spread را بنویسید.",
+    "options": [],
+    "answer": "spread",
+    "explanation": "spread از الگوی A–A–A پیروی می‌کند؛ نوشتار گذشته نیز spread است، هرچند تلفظ گذشته متفاوت است."
+  },
+  {
+    "id": 32,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "صورت سوم فعل lie به معنی «دراز کشیدن» چیست؟",
+    "options": [],
+    "answer": "lain",
+    "explanation": "سه صورت lie در این معنا lie–lay–lain است؛ آن را با lay–laid–laid به معنی گذاشتن اشتباه نکنید."
+  },
+  {
+    "id": 33,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “He has ___ the parcel on the chair”، اسم مفعول lay به معنی «گذاشتن» را بنویسید.",
+    "options": [],
+    "answer": "laid",
+    "explanation": "lay–laid–laid؛ برخلاف lie به معنی دراز کشیدن، اسم مفعول این فعل laid است."
+  },
+  {
+    "id": 34,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "جای خالی: “The mechanic has ___ the broken part.” (replace with the past participle of take)",
+    "options": [],
+    "answer": "taken",
+    "explanation": "take–took–taken؛ پس از has شکل سوم taken لازم است، نه took."
+  },
+  {
+    "id": 35,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "اسم مفعول فعل beat را در “The team has ___ its rival twice” بنویسید.",
+    "options": [],
+    "answer": "beaten",
+    "explanation": "صورت پایه و گذشتهٔ ساده beat هستند، اما اسم مفعول beaten است؛ همین تفاوت دام اصلی است."
+  },
+  {
+    "id": 36,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “The note was ___ in the wrong drawer”، اسم مفعول hide را بنویسید.",
+    "options": [],
+    "answer": "hidden",
+    "explanation": "hide–hid–hidden؛ در ساخت مجهول was + شکل سوم، hidden لازم است."
+  },
+  {
+    "id": 37,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "فعل read را در “I have ___ this chapter already” با املای درست کامل کنید.",
+    "options": [],
+    "answer": "read",
+    "explanation": "نوشتار شکل پایه، گذشته و اسم مفعول یکسان است. در این جمله تلفظ /red/ و نقش اسم مفعول دارد."
+  },
+  {
+    "id": 38,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “The bottle ___ during transport”، گذشتهٔ سادهٔ break را بنویسید.",
+    "options": [],
+    "answer": "broke",
+    "explanation": "break–broke–broken؛ چون جمله گذشتهٔ ساده و معلوم است، broke درست است؛ broken شکل سوم است."
+  },
+  {
+    "id": 39,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "اسم مفعول grow را در “The seedlings have ___ quickly” بنویسید.",
+    "options": [],
+    "answer": "grown",
+    "explanation": "grow–grew–grown؛ با have اسم مفعول grown می‌آید."
+  },
+  {
+    "id": 40,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "کدام شکل در “The suspect ___ the evidence last night” جای خالی را پر می‌کند؟ (steal)",
+    "options": [],
+    "answer": "stole",
+    "explanation": "steal–stole–stolen؛ قید last night نشان‌دهندهٔ گذشتهٔ ساده است، پس stole لازم است."
+  },
+  {
+    "id": 41,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “The evidence was ___ from the office”، اسم مفعول steal را بنویسید.",
+    "options": [],
+    "answer": "stolen",
+    "explanation": "برای مجهول باید be + اسم مفعول به کار رود؛ steal–stole–stolen، پس stolen پاسخ است."
+  },
+  {
+    "id": 42,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "شکل گذشتهٔ سادهٔ فعل lead را بنویسید: “She ___ the group through the forest.”",
+    "options": [],
+    "answer": "led",
+    "explanation": "lead–led–led؛ تلفظ و املای led را با اسم lead یا صورت پایه lead اشتباه نگیرید."
+  },
+  {
+    "id": 43,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “They had ___ all the supplies before the trip”، اسم مفعول eat را بنویسید.",
+    "options": [],
+    "answer": "eaten",
+    "explanation": "eat–ate–eaten؛ وجود had گذشتهٔ کامل می‌سازد و eaten لازم است."
+  },
+  {
+    "id": 44,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "جای خالی: “The branch ___ under the weight.” (گذشتهٔ سادهٔ bend)",
+    "options": [],
+    "answer": "bent",
+    "explanation": "bend–bent–bent؛ گذشته و اسم مفعول یکسان‌اند و در این جمله گذشتهٔ ساده نیاز است."
+  },
+  {
+    "id": 45,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “He has ___ the invitation”، شکل سوم choose را وارد کنید.",
+    "options": [],
+    "answer": "chosen",
+    "explanation": "choose–chose–chosen؛ has با اسم مفعول chosen می‌آید، نه با chose."
+  },
+  {
+    "id": 46,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "اسم مفعول sow را در “The seeds have been ___ in rows” بنویسید.",
+    "options": [],
+    "answer": "sown",
+    "explanation": "کارت الگوی sowed/sown را ثبت می‌کند؛ پس از have been صورت سوم sown در جملهٔ داده‌شده مناسب است."
+  },
+  {
+    "id": 47,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "شکل سوم get را مطابق کارت (گونهٔ ثبت‌شده) در “She has ___ much better” بنویسید.",
+    "options": [],
+    "answer": "gotten",
+    "explanation": "کارت gotten را صورت سوم و got را گونهٔ جایگزین می‌آورد. پاسخ پیش‌فرض طبق کارت gotten است؛ هر دو در گونه‌های انگلیسی پذیرفته‌اند."
+  },
+  {
+    "id": 48,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "در “The parcel was ___ to the wrong address”، اسم مفعول send را بنویسید.",
+    "options": [],
+    "answer": "sent",
+    "explanation": "send–sent–sent؛ ساخت مجهول گذشته به was + اسم مفعول نیاز دارد و sent هر دو صورت گذشته و سوم است."
+  },
+  {
+    "id": 49,
+    "level": "hard",
+    "type": "fill_blank",
+    "question": "صورت سوم فعل fly را در “The plane has ___ beyond the mountains” بنویسید.",
+    "options": [],
+    "answer": "flown",
+    "explanation": "fly–flew–flown؛ flew گذشتهٔ ساده است، اما پس از has باید flown بیاید."
+  },
+  {
+    "id": 50,
+    "level": "hard",
+    "type": "multiple_choice",
+    "question": "کدام شکل‌ها جمله را کامل می‌کنند؟ “The ball ___ the window yesterday, and the window has been ___.”",
+    "options": [
+      "hit / hit",
+      "hitted / hit",
+      "hit / hitted",
+      "hitted / hitted"
+    ],
+    "answer": "hit / hit",
+    "explanation": "hit از الگوی A–A–A پیروی می‌کند؛ صورت پایه، گذشته و اسم مفعول یکسان است. بنابراین نه در گذشتهٔ ساده و نه پس از has شکل hitted به کار نمی‌رود."
+  }
+]

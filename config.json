@@ -1,4 +1,5 @@
 {
+  "app_id": "irregular_verbs_en",
   "app": {
     "title": "افعال بی‌قاعده انگلیسی",
     "subtitle": "فلش‌کارت و جعبه لایتنر هوشمند",
@@ -7,10 +8,16 @@
   },
   "links": [
     {
+      "id": "otherapps",
+      "title": "بانک همه فلش‌اپ‌ها",
+      "icon": "🧩",
+      "url": "https://github.com/..."
+    },
+    {
       "id": "github",
       "title": "مخزن گیت‌هاب پروژه",
       "icon": "🛠️",
-      "url": "https://github.com/..."
+      "url": "https://github.com/chilaboard/FlashCard-English-Irregular-Verbs"
     },
     {
       "id": "video",
@@ -22,13 +29,13 @@
       "id": "pdf",
       "title": "دانلود نسخه چاپی PDF",
       "icon": "🖨️",
-      "url": "https://..."
+      "url": "https://github.com/chilaboard/FlashCard-English-Irregular-Verbs/tree/main/print"
     },
     {
       "id": "support",
       "title": "پشتیبانی و ارتباط با ما",
       "icon": "💬",
-      "url": "https://t.me/chilaboard"
+      "url": "https://t.me/Javad_Boorghani"
     }
   ],
   "quiz_settings": {
